@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=!, initial-scale=1.0">
+        <title>practice activity</title>
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+</style>
+</head>
+<body>
+
+<ul>
+  <li><a href="#home">Help</a></li>
+  <li><a href="#news">Locate</a></li>
+  
+</ul>
+
+
+<br> 
+<br>
+
+</body>
+</html>
+
+
+
+
+
+
+<style>
+
+
+
+
+form {
+background-color: plum;
+padding: 30px 25px;
+border-radius: 10px;
+width: 320px;
+}
+label{
+display: block;
+margin-bottom: 8px;
+font-weight: bold;
+}
+.form-control{
+width: 100%;
+padding: 12px;
+border: 1px solid purple;
+border-radius: 6px;
+box-sizing: border-box;
+}
+button{
+width: 100%;
+padding: 12px;
+border-radius: 6px;
+background-color: purple;
+color: white;
+font-size: 16px;
+cursor: pointer;
+}
+#result{
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    border-radius: 6px;
+    background-color: plum;
+}
+
+
+
+</style>
+
+    </head>
+    <body>
+      <form>
+<label>Want a gaming laptop? Enter your budget.</label>
+<input type="number" class="form-control" id="num1">
+
+
+
+<br>
+<button type="button" class="btn btn-sucess" onclick="sapphire()">Search</button>
+<div id="reult">  </div>
+<input type="number" class="form-control" id="num1">
+<button type="button" class="btn btn-sucess" onclick="sapphire()">submit for students</button>
+
+      </form>  
+<script>
+    function sapphire(){
+        let sap1= document.getElementById("num1").value;
+        let ops=Number(sap1) * 0.20;
+        
+        document.getElementById("result").innerHTML=" The sum is "
+        +ops;
+    }
+</script>
+
+
+    </body>
+    </html>
+    
